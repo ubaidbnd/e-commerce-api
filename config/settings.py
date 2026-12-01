@@ -37,7 +37,14 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'django_restframework',
+
+    # local apps
+    'users',
+    'products',
+    'orders',
+
+    # third party apps
+    'rest_framework',
 ]
 
 MIDDLEWARE = [
@@ -126,3 +133,5 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+AUTH_USER_MODEL = 'users.User'
